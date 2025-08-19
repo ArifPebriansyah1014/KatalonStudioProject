@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TS - Saucedemo Checkout Product</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>70f0cefe-3da7-4053-bf0a-8c4f18db913d</testSuiteGuid>
+   <testCaseLink>
+      <guid>5860ae98-0f3f-4722-a66e-419394f94527</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC - Sauce Demo Checkout Product</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>875f43ec-f97e-4ee8-a5de-49978c1d9249</id>
+         <iterationEntity>
+            <iterationType>SPECIFIC</iterationType>
+            <value>2</value>
+         </iterationEntity>
+         <testDataId>Data Files/SauceDemoData</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>875f43ec-f97e-4ee8-a5de-49978c1d9249</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>product</value>
+         <variableId>cc509722-4eea-4a93-b16d-351552756478</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>875f43ec-f97e-4ee8-a5de-49978c1d9249</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>firstName</value>
+         <variableId>4176c6c2-21ba-4d06-9b18-744090e4dc46</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>875f43ec-f97e-4ee8-a5de-49978c1d9249</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>lastName</value>
+         <variableId>913aaadc-3425-4b28-9b4c-f951affec41a</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>875f43ec-f97e-4ee8-a5de-49978c1d9249</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>postalCode</value>
+         <variableId>80dedc8b-2fd4-41e5-b307-54fe296c7e2d</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
